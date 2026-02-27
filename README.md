@@ -114,8 +114,8 @@ The code generates two main figures:
 # Install dependencies
 pip install jax jaxlib optax matplotlib numpy scipy
 
-# Run the full demo
-python spod_mcfi_demo.py
+# Run the full demo inside of this notebook
+spod_mcfi_demo.ipynb
 ```
 
 The script will:
@@ -149,3 +149,4 @@ The script will:
 ## 📝 License
 
 MIT License - feel free to use and modify with attribution.
+
